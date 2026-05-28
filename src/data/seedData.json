@@ -1,0 +1,209 @@
+{
+  "employees": [
+    {
+      "id": "emp-1",
+      "name": "Sarah Jenkins",
+      "email": "sarah.j@company.internal",
+      "role": "Chief Executive Officer",
+      "department": "Executive",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "bio": "Building the future of corporate synergy and tech innovation. Leading with empathy and clear vision.",
+      "joinDate": "2020-01-15",
+      "vertical": "Leadership",
+      "badges": ["Visionary", "Community Champion"],
+      "points": 450
+    },
+    {
+      "id": "emp-2",
+      "name": "Marcus Chen",
+      "email": "marcus.c@company.internal",
+      "role": "VP of Technology",
+      "department": "Engineering",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "bio": "Scaling infrastructure and fostering high-performance development teams.",
+      "joinDate": "2021-03-22",
+      "vertical": "Tech & Dev",
+      "badges": ["Tech Guru", "Problem Solver"],
+      "points": 390
+    },
+    {
+      "id": "emp-3",
+      "name": "Aisha Rahman",
+      "email": "aisha.r@company.internal",
+      "role": "Director of Product Management",
+      "department": "Product",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150",
+      "bio": "Obsessed with user-centric design and agile execution strategies.",
+      "joinDate": "2022-06-10",
+      "vertical": "Tech & Dev",
+      "badges": ["Product Wizard", "Innovator"],
+      "points": 320
+    },
+    {
+      "id": "emp-4",
+      "name": "David Miller",
+      "email": "david.m@company.internal",
+      "role": "Principal Software Architect",
+      "department": "Engineering",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "bio": "Rust/Go enthusiast, system optimizer, cloud strategist.",
+      "joinDate": "2021-11-01",
+      "vertical": "Tech & Dev",
+      "badges": ["Master Builder", "Code Crafter"],
+      "points": 280
+    },
+    {
+      "id": "emp-5",
+      "name": "Elena Rostova",
+      "email": "elena.r@company.internal",
+      "role": "Lead Product Designer",
+      "department": "Design",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "bio": "Crafting beautiful interfaces, micro-interactions, and accessible digital ecosystems.",
+      "joinDate": "2023-02-14",
+      "vertical": "Creative",
+      "badges": ["Pixel Perfect", "Design Star"],
+      "points": 350
+    },
+    {
+      "id": "emp-6",
+      "name": "Gaurav Sen",
+      "email": "gaurav.s@company.internal",
+      "role": "Senior Frontend Developer",
+      "department": "Engineering",
+      "avatar": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150",
+      "bio": "React & Tailwind enthusiast. Crafting rich frontend micro-frontends and fast web experiences.",
+      "joinDate": "2024-05-01",
+      "vertical": "Tech & Dev",
+      "badges": ["Rising Star"],
+      "points": 180
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Welcome to our Q3 Business Launch!",
+      "category": "Management Vision",
+      "author": "Sarah Jenkins",
+      "date": "2026-05-27",
+      "summary": "Focusing on expansion into APAC markets and rolling out our new AI-assisted operations suite.",
+      "content": "Hello team, as we prepare for Q3, our primary strategic focus remains scaling operations in the APAC region while adopting generative tools internally. Let's aim to simplify workflows and align closely across Product and Sales.",
+      "pinned": true
+    },
+    {
+      "id": "ann-2",
+      "title": "May Town Hall & Leadership Meet Outcomes",
+      "category": "Leadership Meet",
+      "author": "Marcus Chen",
+      "date": "2026-05-24",
+      "summary": "Key milestones reached: 99.99% system uptime, client onboarding time reduced by 40%.",
+      "content": "From the monthly leadership sync: we reviewed operational health and product velocity. Highlights include the successful load testing of the Nexus 2.0 platform and standardizing design systems.",
+      "pinned": false
+    },
+    {
+      "id": "ann-3",
+      "title": "Landmark Deal: Secured Partnership with GlobalTech Corp",
+      "category": "Project Wins",
+      "author": "Sarah Jenkins",
+      "date": "2026-05-20",
+      "summary": "$4.5M multi-year contract for platform engineering and modernization.",
+      "content": "We are extremely proud to announce that after months of pitch and diligence, our Sales and Engineering pods closed our largest deal this year with GlobalTech Corp! Huge kudos to the pitch team.",
+      "pinned": true
+    }
+  ],
+  "appreciations": [
+    {
+      "id": "appr-1",
+      "senderId": "emp-3",
+      "receiverId": "emp-5",
+      "message": "Elena designed the new prototype with such attention to detail! The micro-interactions look incredible and the feedback loops are perfectly clean. You rock!",
+      "date": "2026-05-27",
+      "likes": 18,
+      "comments": [
+        {
+          "id": "c-1",
+          "authorName": "Marcus Chen",
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+          "text": "Agreed, the animations are buttery smooth!",
+          "date": "2026-05-27"
+        }
+      ]
+    },
+    {
+      "id": "appr-2",
+      "senderId": "emp-2",
+      "receiverId": "emp-4",
+      "message": "Shoutout to David for setting up our new CI/CD pipeline and resolving the deployment bottlenecks over the weekend. Saved us hours of developer lag!",
+      "date": "2026-05-26",
+      "likes": 24,
+      "comments": []
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-1",
+      "title": "Global Employee Handbook 2026",
+      "category": "Handbook",
+      "url": "#",
+      "size": "4.2 MB",
+      "format": "PDF"
+    },
+    {
+      "id": "res-2",
+      "title": "Remote Work and Flexible Hours Policy",
+      "category": "Policies",
+      "url": "#",
+      "size": "1.8 MB",
+      "format": "PDF"
+    },
+    {
+      "id": "res-3",
+      "title": "Company Brand Assets & Logos Suite",
+      "category": "Design Guidelines",
+      "url": "#",
+      "size": "45.0 MB",
+      "format": "ZIP"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "disc-1",
+      "title": "Best practices for React 19 transition?",
+      "authorName": "David Miller",
+      "category": "Technical",
+      "repliesCount": 5,
+      "date": "2026-05-25",
+      "replies": [
+        {
+          "authorName": "Marcus Chen",
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+          "text": "We should wait for next major patch. Main blockers are libraries relying on legacy Context APIs.",
+          "date": "2026-05-26"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-1",
+      "title": "May Town Hall - All Hands Sync",
+      "date": "2026-05-29",
+      "time": "15:00 - 16:30 IST",
+      "type": "General"
+    },
+    {
+      "id": "ev-2",
+      "title": "Design Critique & Ideation Session",
+      "date": "2026-05-30",
+      "time": "11:00 - 12:00 IST",
+      "type": "Creative"
+    },
+    {
+      "id": "ev-3",
+      "title": "Nexus Release Retrospective",
+      "date": "2026-06-02",
+      "time": "14:00 - 15:30 IST",
+      "type": "Engineering"
+    }
+  ]
+}
