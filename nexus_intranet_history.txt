@@ -1,0 +1,56 @@
+========================================================================
+NEXUS CORPORATE INTRANET DEVELOPMENT HISTORY & PROMPTS LOG
+========================================================================
+
+------------------------------------------------------------------------
+PHASE 1: APP SCAFFOLDING & STRUCTURE (PREVIOUS SESSION)
+------------------------------------------------------------------------
+Prompt:
+"Generate a complete, fully-featured project scaffold for a React-based Corporate Intranet web app and parallel mobile app (with Zustand, TailwindCSS, routing, mock data, and components) inside a directory on the G: drive."
+
+Output Scaffold:
+- Created React & Tailwind project files (package.json, tailwind.config.js, index.html, index.css)
+- Page layouts: Dashboard.jsx, Directory.jsx, CelebrationHub.jsx, KnowledgeHub.jsx, CultureSection.jsx, AdminCenter.jsx
+- State Management: useIntranetStore.js (Zustand)
+- Shared seedData.json for employee bios, announcements, and events.
+
+------------------------------------------------------------------------
+PHASE 2: DETAILED FEATURE ENHANCEMENT
+------------------------------------------------------------------------
+Prompt:
+"Build a dynamic and Interactive Corporate Intranet for a web application (all detailed features) with a mobile apk (limited features) for all employees across the Organization ecosystem, covering all departments... visibility, engagement, alignment and culture... peer appreciation, achievement highlights, new joinee welcome carousels, celebration posts with replies, employee experiences, and some gamification elements with leaderboards... act as a simple knowledge and reference hub..."
+
+AI Implementation Response summary:
+- Modified Zustand store `useIntranetStore.js` to manage multi-emoji reactions, RSVPs, media feedback reels, welcome remarks, and accept-solution tags.
+- Rewrote `Dashboard.jsx` to build:
+  1. Leadership Vision Carousel with mock voice briefing simulation.
+  2. Project wins & footprints timeline.
+  3. Interactive calendar with Going/Maybe/No RSVPs.
+- Rewrote `Directory.jsx` with Colleague profile drawer showing stats/badges and direct kudos forms.
+- Rewrote `CelebrationFeed.jsx` with active emoji reactions (Heart, Clap, Fire, Celebrate), joiner carousel welcome comment logs, and a point-redemption Perks Shop.
+- Rewrote `KnowledgeHub.jsx` with photo media lightbox, liking/commenting, and forum upvote + accepted solution marking.
+- Rewrote `AdminCenter.jsx` with document policy uploads and a multi-tenant boundary discovery tester.
+- Rewrote `MobileAppView.jsx` to sync active RSVPs and kudos reactions inside a mobile viewport container.
+
+------------------------------------------------------------------------
+PHASE 3: LAYOUT CORRECTIONS & FIXES
+------------------------------------------------------------------------
+1. Dropdown UI Fix
+   Prompt: "dropdown ui fix color not visisble show bright"
+   AI Response: Set explicit styling on all <select> tags and <option> tags (e.g. style={{ backgroundColor: '#0f172a', color: '#f8fafc' }}) to prevent OS/browser default dark rendering issues.
+   
+2. Sidebar Collapsible & Sticky/Fixed scrolling
+   Prompt: "or side bar show hide and sticky not fix it" / "sidebar not to be scroll make fixed and main scrolled"
+   AI Response: 
+   - Set viewport wrapper style to h-screen overflow-hidden on the parent container.
+   - Assigned h-full overflow-y-auto to the sidebar column so it behaves as fixed height.
+   - Set h-full overflow-hidden flex flex-col to the main content container, and overflow-y-auto inside main content.
+   - Embedded sidebar collapse triggers (w-64 to w-20) and mobile hamburger menu drawers.
+
+3. React Syntax Parenthesis Fix
+   Prompt: "fix parenthesis"
+   AI Response: Fixed CelebrationFeed.jsx compile error by adding the missing closing </Card> tag inside the loop and removing the early wrapper div closing tag.
+
+4. Git Ignore Files
+   Prompt: "fix git ignore files"
+   AI Response: Added standard React-Vite .gitignore rules (node_modules, dist, .env, OS cache files).
